@@ -174,7 +174,7 @@ window.KUMAON_PRODUCTS = [
     category: "pooja",
     categoryLabel: "Pooja & Festive",
     badge: "New • Handcrafted",
-    price: 549,
+    price: 199,
     priceNote: "Plush pipe-cleaner idol",
     image: "images/chenille-shivling-lotus.jpg",
     description:
@@ -187,7 +187,7 @@ window.KUMAON_PRODUCTS = [
     category: "accessories",
     categoryLabel: "Hair Accessories",
     badge: "New • Handmade",
-    price: 199,
+    price: 79,
     priceNote: "Set of 2 clips",
     image: "images/chenille-heart-clips.jpg",
     description:
@@ -200,7 +200,7 @@ window.KUMAON_PRODUCTS = [
     category: "accessories",
     categoryLabel: "Hair Accessories",
     badge: "New • Handmade",
-    price: 249,
+    price: 99,
     priceNote: "Set of 2 bands",
     image: "images/chenille-flower-bands.jpg",
     description:
@@ -213,7 +213,7 @@ window.KUMAON_PRODUCTS = [
     category: "accessories",
     categoryLabel: "Hair Accessories",
     badge: "New • Handmade",
-    price: 229,
+    price: 89,
     priceNote: "Single floral claw",
     image: "images/chenille-sunflower-claw.jpg",
     description:
