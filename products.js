@@ -7,7 +7,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Viral Bestseller",
     price: 1199,
     priceNote: "Indicative starting price",
-    image: "images/hero-aipan.jpg",
+    image: "images/hero-aipan.jpg?v=2",
     description:
       "Hand-painted insulated steel bottle paired with matching ceramic tea mug in classic geru maroon & crisp white Aipan motifs.",
     defaultNote: "Standard Geru Maroon & White",
@@ -20,7 +20,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Real Photo",
     price: 1599,
     priceNote: "Kettle + 6 shaped coasters",
-    image: "images/aipan-kettle-coasters.jpg",
+    image: "images/aipan-kettle-coasters.jpg?v=2",
     description:
       "Artisan-painted decorative tea kettle with brass handle paired with 6 matching lotus-motif Aipan coasters for festive hosting.",
     defaultNote: "Kettle + 6 Lotus Coasters",
@@ -33,7 +33,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Chai Lover Pick",
     price: 649,
     priceNote: "Set of 6 + wooden stand",
-    image: "images/aipan-coasters-real.jpg",
+    image: "images/aipan-coasters-real.jpg?v=2",
     description:
       "Round lotus-mandala hand-painted wooden coasters with matching painted stand. Sealed for daily chai & coffee.",
     defaultNote: "Set of 6 with stand",
@@ -46,7 +46,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Custom Devanagari",
     price: 1299,
     priceNote: "Personalized family name",
-    image: "images/aipan-atithi-nameplate.jpg",
+    image: "images/aipan-atithi-nameplate.jpg?v=2",
     description:
       "Hand-painted crimson Aipan wooden nameplate featuring auspicious yellow Om-Ganesha art, traditional borders, and custom Hindi lettering.",
     defaultNote: "Custom family name in Hindi/English",
@@ -59,7 +59,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Housewarming Gift",
     price: 1399,
     priceNote: "Framed + mirror border",
-    image: "images/aipan-ganesha-nameplate.jpg",
+    image: "images/aipan-ganesha-nameplate.jpg?v=2",
     description:
       "Traditional framed Aipan nameplate with auspicious Ganesha motif, shimmering mirror-studded border, and custom family surname lettering.",
     defaultNote: "Ganesha motif + custom surname",
@@ -72,7 +72,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Customizable",
     price: 1499,
     priceNote: "Price varies by size",
-    image: "images/lippan-nameplate-real.jpg",
+    image: "images/lippan-nameplate-real.jpg?v=2",
     description:
       "Raised clay relief & shimmering mirror work with your family/couple names, butterflies, and floral accents in festive or pastel palettes.",
     defaultNote: "Specify couple/family name in customizer",
@@ -85,7 +85,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Gift Pick",
     price: 599,
     priceNote: "Standard photo size",
-    image: "images/aipan-photo-frame.jpg",
+    image: "images/aipan-photo-frame.jpg?v=2",
     description:
       "Deep geru-red wooden photo frame hand-painted with intricate white Kumaoni Aipan floral and geometric borders.",
     defaultNote: "Geru Red & White border",
@@ -98,7 +98,7 @@ window.KUMAON_PRODUCTS = [
     badge: "3-Piece Bridal Set",
     price: 1699,
     priceNote: "Thali + Kalash + Channi",
-    image: "images/karwachauth-thali-set.jpg",
+    image: "images/karwachauth-thali-set.jpg?v=2",
     description:
       "Complete pearl-trimmed Karwa Chauth pooja set with hand-painted Aipan mandalas and custom couple names / 'सदा सौभाग्यवती भवः' calligraphy.",
     defaultNote: "Specify couple names for Thali center",
@@ -111,7 +111,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Traditional Pot",
     price: 799,
     priceNote: "Single hand-painted pot",
-    image: "images/aipan-gagri-real.jpg",
+    image: "images/aipan-gagri-real.jpg?v=2",
     description:
       "Traditional maroon Pahadi gagri pot adorned with geometric Aipan borders, swastika, and marigold leaf patterns for pooja & festivals.",
     defaultNote: "Maroon & Turmeric Yellow",
@@ -124,7 +124,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Sacred Craft",
     price: 899,
     priceNote: "Handcrafted wood",
-    image: "images/aipan-chauki-real.jpg",
+    image: "images/aipan-chauki-real.jpg?v=2",
     description:
       "Hand-painted wooden pooja chowki featuring sacred Lakshmi Paduka footprints and lotus mandala for your home mandir.",
     defaultNote: "Lakshmi Paduka & Lotus motif",
@@ -137,7 +137,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Custom Colors",
     price: 1299,
     priceNote: "Cotton cord + mirror",
-    image: "images/macrame-mirror.jpg",
+    image: "images/macrame-mirror.jpg?v=2",
     description:
       "Hand-knotted macramé wall mirror in soft pastel pink, yellow, or cream cotton cord with delicate tassels for cozy corners.",
     defaultNote: "Pastel Pink & Cream",
@@ -150,7 +150,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Handmade",
     price: 1099,
     priceNote: "Made to order",
-    image: "images/macrame-ganesh.jpg",
+    image: "images/macrame-ganesh.jpg?v=2",
     description:
       "Auspicious hand-knotted Ganesh Ji wall hanging blending traditional devotion with warm modern macramé texture.",
     defaultNote: "Ivory & Maroon accents",
@@ -163,7 +163,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Any Phone Model",
     price: 499,
     priceNote: "Sealed finish",
-    image: "images/aipan-phone-cover-real.jpg",
+    image: "images/aipan-phone-cover-real.jpg?v=2",
     description:
       "Bespoke hand-painted Aipan phone case with mandala & heart motifs, sealed with protective coat. Mention your exact smartphone model.",
     defaultNote: "Specify phone model",
@@ -176,7 +176,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Handcrafted",
     price: 199,
     priceNote: "Plush pipe-cleaner idol",
-    image: "images/chenille-shivling-lotus.jpg",
+    image: "images/chenille-shivling-lotus.jpg?v=2",
     description:
       "Soft handcrafted chenille Shivling seated on a pink lotus base with white tripundra tilak, belpatra leaves, and floral accents.",
     defaultNote: "Shivling on Pink Lotus",
@@ -189,7 +189,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Handmade",
     price: 79,
     priceNote: "Set of 2 clips",
-    image: "images/chenille-heart-clips.jpg",
+    image: "images/chenille-heart-clips.jpg?v=2",
     description:
       "Cute fuzzy chenille triple-heart hair clips in vibrant pink and sky-blue shades—lightweight and gift-ready.",
     defaultNote: "Pink & Sky-Blue Pair",
@@ -202,7 +202,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Handmade",
     price: 99,
     priceNote: "Set of 2 bands",
-    image: "images/chenille-flower-bands.jpg",
+    image: "images/chenille-flower-bands.jpg?v=2",
     description:
       "Soft yellow elastic hairbands topped with handcrafted deep-green chenille blossoms and bright yellow centers.",
     defaultNote: "Green & Yellow Pair",
@@ -215,7 +215,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Handmade",
     price: 89,
     priceNote: "Single floral claw",
-    image: "images/chenille-sunflower-claw.jpg",
+    image: "images/chenille-sunflower-claw.jpg?v=2",
     description:
       "Cheerful handmade yellow sunflower claw clip crafted from plush chenille petals for everyday styling.",
     defaultNote: "Yellow Sunflower Claw",
@@ -228,7 +228,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Uttarakhand",
     price: 449,
     priceNote: "Aipan + pipe-cleaner decor",
-    image: "images/golu-devta-frame.jpg",
+    image: "images/golu-devta-frame.jpg?v=2",
     description:
       "Hand-decorated Golu Devta devotional photo frame blending traditional geru-white Aipan borders with colorful pipe-cleaner floral accents.",
     defaultNote: "Golu Devta Devotional Frame",
@@ -241,7 +241,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Custom Initials",
     price: 199,
     priceNote: "Single stem, pot, or engagement gift",
-    image: "images/pipe-cleaner-flowers.jpg",
+    image: "images/pipe-cleaner-flowers.jpg?v=2",
     description:
       "Handcrafted forever-blooming chenille flowers—available as single stems, potted heart-petal arrangements, or custom couple-initial engagement gifts.",
     defaultNote: "Specify pot/stem & optional initials",
@@ -254,7 +254,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Cute Gift",
     price: 99,
     priceNote: "Custom colors & charms",
-    image: "images/pipe-cleaner-bag-charms.jpg",
+    image: "images/pipe-cleaner-bag-charms.jpg?v=2",
     description:
       "Lightweight, fuzzy handmade chenille flower and heart bag charms with gold clasps—perfect for totes, backpacks, and keys.",
     defaultNote: "Pastel Pink Flower & Heart Charm",
@@ -267,7 +267,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Christmas Special",
     price: 249,
     priceNote: "Ornaments or dashboard spring tree",
-    image: "images/christmas-pipe-cleaner.jpg",
+    image: "images/christmas-pipe-cleaner.jpg?v=2",
     description:
       "Festive handmade chenille Christmas tree ornaments (candy canes, bows, stars) and dancing spring mini trees for car dashboards or kids' gifts.",
     defaultNote: "Specify ornaments or dancing dashboard tree",
@@ -280,7 +280,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Forever Bloom",
     price: 249,
     priceNote: "Handmade green pot + pink hearts",
-    image: "images/pipe-cleaner-heart-pot.jpg",
+    image: "images/pipe-cleaner-heart-pot.jpg?v=2",
     description:
       "Handcrafted green chenille pot filled with pink & pastel heart-shaped pipe-cleaner blooms—a forever gift that never fades.",
     defaultNote: "Green Pot + Pink Heart Blooms",
@@ -293,7 +293,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Christmas Edition",
     price: 99,
     priceNote: "Handmade festive clips",
-    image: "images/christmas-hair-clips.jpg",
+    image: "images/christmas-hair-clips.jpg?v=2",
     description:
       "Adorable handmade red-cherry, green clover, and heart pipe-cleaner hair clips crafted for festive Christmas & winter hairstyles.",
     defaultNote: "Specify Cherry / Clover / Heart",
@@ -306,7 +306,7 @@ window.KUMAON_PRODUCTS = [
     badge: "New • Spring Base",
     price: 179,
     priceNote: "Car dashboard / kids' gift",
-    image: "images/dancing-christmas-tree.jpg",
+    image: "images/dancing-christmas-tree.jpg?v=2",
     description:
       "Cute bouncy spring-base pipe-cleaner Christmas tree topped with a pink star and colorful pompoms—ideal for car dashboards or kids.",
     defaultNote: "Spring-base Mini Tree",
@@ -319,7 +319,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Uttarakhand Craft",
     price: 999,
     priceNote: "Custom sizes available",
-    image: "images/aipan-mandir.jpg",
+    image: "images/aipan-mandir.jpg?v=2",
     description:
       "Traditional wooden home temple hand-painted in auspicious geru red with crisp white Kumaoni Aipan borders and golden Om motif.",
     defaultNote: "Red & White Aipan Mandir",
@@ -332,7 +332,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Hand-Sculpted",
     price: 249,
     priceNote: "Custom clay idol",
-    image: "images/clay-shivji-idol.jpg",
+    image: "images/clay-shivji-idol.jpg?v=2",
     description:
       "Hand-sculpted devotional clay Shivji idol with tripundra tilak, golden necklace detailing, and vibrant hand-painted finish.",
     defaultNote: "Hand-sculpted Clay Shivji",
