@@ -124,7 +124,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Sacred Craft",
     price: 899,
     priceNote: "Handcrafted wood",
-    image: "images/aipan-coasters.jpg",
+    image: "images/aipan-chauki-real.jpg",
     description:
       "Hand-painted wooden pooja chowki featuring sacred Lakshmi Paduka footprints and lotus mandala for your home mandir.",
     defaultNote: "Lakshmi Paduka & Lotus motif",
@@ -150,7 +150,7 @@ window.KUMAON_PRODUCTS = [
     badge: "Handmade",
     price: 1099,
     priceNote: "Made to order",
-    image: "images/macrame-mirror.jpg",
+    image: "images/macrame-ganesh.jpg",
     description:
       "Auspicious hand-knotted Ganesh Ji wall hanging blending traditional devotion with warm modern macramé texture.",
     defaultNote: "Ivory & Maroon accents",
@@ -271,5 +271,70 @@ window.KUMAON_PRODUCTS = [
     description:
       "Festive handmade chenille Christmas tree ornaments (candy canes, bows, stars) and dancing spring mini trees for car dashboards or kids' gifts.",
     defaultNote: "Specify ornaments or dancing dashboard tree",
+  },
+  {
+    id: "pipe-cleaner-heart-pot",
+    name: "Potted Heart-Petal Pipe-Cleaner Flower Pot",
+    category: "gifts",
+    categoryLabel: "Pipe Cleaner • Gifts",
+    badge: "New • Forever Bloom",
+    price: 249,
+    priceNote: "Handmade green pot + pink hearts",
+    image: "images/pipe-cleaner-heart-pot.jpg",
+    description:
+      "Handcrafted green chenille pot filled with pink & pastel heart-shaped pipe-cleaner blooms—a forever gift that never fades.",
+    defaultNote: "Green Pot + Pink Heart Blooms",
+  },
+  {
+    id: "christmas-hair-clips",
+    name: "Christmas Cherry & Clover Hair Clips Set",
+    category: "accessories",
+    categoryLabel: "Hair Accessories",
+    badge: "Christmas Edition",
+    price: 99,
+    priceNote: "Handmade festive clips",
+    image: "images/christmas-hair-clips.jpg",
+    description:
+      "Adorable handmade red-cherry, green clover, and heart pipe-cleaner hair clips crafted for festive Christmas & winter hairstyles.",
+    defaultNote: "Specify Cherry / Clover / Heart",
+  },
+  {
+    id: "dancing-christmas-tree",
+    name: "Dancing Dashboard Mini Christmas Tree",
+    category: "gifts",
+    categoryLabel: "Festive • Car & Desk",
+    badge: "New • Spring Base",
+    price: 179,
+    priceNote: "Car dashboard / kids' gift",
+    image: "images/dancing-christmas-tree.jpg",
+    description:
+      "Cute bouncy spring-base pipe-cleaner Christmas tree topped with a pink star and colorful pompoms—ideal for car dashboards or kids.",
+    defaultNote: "Spring-base Mini Tree",
+  },
+  {
+    id: "aipan-wooden-mandir",
+    name: "Hand-Painted Aipan Wooden Mandir",
+    category: "pooja",
+    categoryLabel: "Pooja & Mandir",
+    badge: "Uttarakhand Craft",
+    price: 999,
+    priceNote: "Custom sizes available",
+    image: "images/aipan-mandir.jpg",
+    description:
+      "Traditional wooden home temple hand-painted in auspicious geru red with crisp white Kumaoni Aipan borders and golden Om motif.",
+    defaultNote: "Red & White Aipan Mandir",
+  },
+  {
+    id: "clay-shivji-idol",
+    name: "Handmade Clay Shivji Idol",
+    category: "pooja",
+    categoryLabel: "Pooja & Clay Art",
+    badge: "Hand-Sculpted",
+    price: 249,
+    priceNote: "Custom clay idol",
+    image: "images/clay-shivji-idol.jpg",
+    description:
+      "Hand-sculpted devotional clay Shivji idol with tripundra tilak, golden necklace detailing, and vibrant hand-painted finish.",
+    defaultNote: "Hand-sculpted Clay Shivji",
   },
 ];
